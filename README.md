@@ -1,5 +1,9 @@
 # Slot game homework
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="Slot Game Homework: Generate reel configurations and verify payout math">
+</p>
+
 - Python -> 3.10 or newer.
 - Dependencies -> standard library only.
 - Requirements -> [original assignment](assignment.md).
